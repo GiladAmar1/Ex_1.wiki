@@ -10,6 +10,7 @@ Gets String constructor example '4x^2' (coefficient is 4 and power is 2)
 Get Monom
 ***
 # Functions
+![Functions](https://user-images.githubusercontent.com/57942113/70538134-45d08c00-1b6a-11ea-9c93-5d8299454cf5.jpg)
 * [get_coefficient()](https://github.com/GiladAmar1/Ex_1/blob/888c6fa2d69f4f8eab92e7d9187f3ae4571ae08a/src/myMath/Monom.java#L48)
 
 Get coefficient.
