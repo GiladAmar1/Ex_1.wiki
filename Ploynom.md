@@ -15,6 +15,7 @@ init a Polynom from a String such as:
 s: is a string represents a Polynom
 ***
 # Functions
+![Functions](https://user-images.githubusercontent.com/57942113/70538134-45d08c00-1b6a-11ea-9c93-5d8299454cf5.jpg)
 * [String deleteSpace(String s)](https://github.com/GiladAmar1/Ex_1/blob/888c6fa2d69f4f8eab92e7d9187f3ae4571ae08a/src/myMath/Polynom.java#L49)
 
 Delte space.
