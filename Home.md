@@ -1,5 +1,5 @@
 # Welcome!
-This page contains Basic Math in java code operations on polynomial like multiplication,Addition and subtraction and more.
+This page contains Basic Math Methods in java code operations on polynomial like multiplication,Addition and subtraction and more.
 
 ***
 Backround on polynomial can find in this link:
