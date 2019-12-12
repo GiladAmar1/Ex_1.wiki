@@ -62,6 +62,6 @@ Return Operation.
 
 Calculating with value left function , right function and after it use Operation.
 
-[String toString()](https://github.com/GiladAmar1/Ex_1/blob/d61ce80f4d2da18cbb145f32c44e4126ba020bc9/src/myMath/ComplexFunction.java#L289)
+* [String toString()](https://github.com/GiladAmar1/Ex_1/blob/d61ce80f4d2da18cbb145f32c44e4126ba020bc9/src/myMath/ComplexFunction.java#L289)
 
 print the ComplexFinction.
