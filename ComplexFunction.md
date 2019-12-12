@@ -49,7 +49,7 @@ Calculates by value and returns the function with the maximum value.
 Calculates by value and returns the function with the minimum value.
 * [comp(function f1)](https://github.com/GiladAmar1/Ex_1/blob/d61ce80f4d2da18cbb145f32c44e4126ba020bc9/src/myMath/ComplexFunction.java#L219)
 
-[function left()](https://github.com/GiladAmar1/Ex_1/blob/d61ce80f4d2da18cbb145f32c44e4126ba020bc9/src/myMath/ComplexFunction.java#L234)
+* [function left()](https://github.com/GiladAmar1/Ex_1/blob/d61ce80f4d2da18cbb145f32c44e4126ba020bc9/src/myMath/ComplexFunction.java#L234)
 
 Return left.
 * [function right()](https://github.com/GiladAmar1/Ex_1/blob/d61ce80f4d2da18cbb145f32c44e4126ba020bc9/src/myMath/ComplexFunction.java#L240)
